@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prisijungimas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h3 class="card-title text-center mb-4">Prisijungimas</h3>
+                    <p class="text-center">Įveskite vartotojo vardą ir slaptažodį</p>
+                    <form enctype="multipart/form-data" action="login.php" method="POST" class="needs-validation" novalidate>
+                        <div class="mb-3">
+                            <label for="prisijungimo_vardas" class="form-label">Vartotojo vardas</label>
+                            <input type="text" class="form-control" id="prisijungimo_vardas" name="prisijungimo_vardas" required>
+                            <div class="invalid-feedback">Prašome įvesti vartotojo vardą.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="ivestas_slaptazodis" class="form-label">Slaptažodis</label>
+                            <input type="password" class="form-control" id="ivestas_slaptazodis" name="ivestas_slaptazodis" required>
+                            <div class="invalid-feedback">Prašome įvesti slaptažodį.</div>
+                        </div>
+                        <div class="d-flex gap-2 justify-content-center mb-3">
+                            <input type="submit" class="btn btn-primary" value="Prisijungti">
+                            <input type="reset" class="btn btn-secondary" value="Ištrinti">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Bootstrap form validation
+(function () {
+    'use strict'
+    const forms = document.querySelectorAll('.needs-validation')
+    Array.from(forms).forEach(function (form) {
+        form.addEventListener('submit', function (event) {
+            if (!form.checkValidity()) {
+                event.preventDefault()
+                event.stopPropagation()
+            }
+            form.classList.add('was-validated')
+        }, false)
+    })
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title_kon}}{{im_pav}}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.php">{{im_pav}}</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.php">{{nav1}}</a></li>
+                <li class="nav-item"><a class="nav-link" href="apie_tekstas.php">{{nav2}}</a></li>
+                <li class="nav-item"><a class="nav-link" href="parduotuvė_tekstas.php">{{nav3}}</a></li>
+                <li class="nav-item"><a class="nav-link active" href="kontaktai_tekstas.php">{{nav4}}</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENT -->
+<div class="container py-5">
+    <h1 class="text-center mb-4">{{header1}}</h1>
+
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <h4>Kontaktinė informacija</h4>
+            <p><strong>{{kontaktas1_tipas}}:</strong> {{kontaktas1_reiksme}}</p>
+			<p><strong>{{kontaktas2_tipas}}:</strong> {{kontaktas2_reiksme}}</p>
+			<p><strong>{{kontaktas3_tipas}}:</strong> {{kontaktas3_reiksme}}</p>
+			<p><strong>{{kontaktas4_tipas}}:</strong> {{kontaktas4_reiksme}}</p>
+
+            <iframe 
+                src="https://maps.google.com/maps?q=vilnius&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="250" style="border:0;" allowfullscreen loading="lazy">
+            </iframe>
+        </div>
+
+        <div class="col-md-6">
+            <h4>{{formos_pav}}</h4>
+            <form method="POST" enctype="multipart/form-data" action="">
+    <div class="mb-3">
+        <label class="form-label">{{formos1}}</label>
+        <input type="text" class="form-control" id="vardas" name="vardas">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">{{formos2}}</label>
+        <input type="email" class="form-control" id="el_pastas" name="el_pastas">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">{{formos3}}</label>
+        <input type="text" class="form-control" id="tema" name="tema">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">{{formos4}}</label>
+        <textarea class="form-control" rows="5" id="zinute" name="zinute"></textarea>
+    </div>
+{{formos_zinute}}
+    <button type="submit" class="btn btn-primary w-100">{{mygtukas}}</button>
+</form>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3 mt-5">
+    <p class="mb-0">{{Teisinė informacija}}</p>
+</footer>
+
+<script src="{{maps}}"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,18 @@
+# Ignoruoti log failus
+*.log
+
+# Ignoruoti kompiliuotus failus
+*.class
+*.o
+*.exe
+
+# Ignoruoti aplinkos (environment) failus
+.env
+
+# Ignoruoti node_modules ir build katalogus
+node_modules/
+dist/
+
+# Ignoruoti IDE konfigūracijos failus
+.vscode/
+.idea/
